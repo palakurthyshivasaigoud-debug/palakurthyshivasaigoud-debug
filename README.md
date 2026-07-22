@@ -21,38 +21,24 @@
 
 ---
 
+
 ## 👨‍💻 About Me
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%">
-
-🎓 &nbsp; **B.Tech — Computer Science & Engineering**
-🤖 &nbsp; **AI / ML Engineer & Data Science Student**
-📍 &nbsp; **India**
-🔭 &nbsp; Building production-ready ML applications
-🌱 &nbsp; Exploring LLMs, Transformers & MLOps
-💼 &nbsp; Open to Internships & Full-time AI/ML Roles
-🎯 &nbsp; Goal: Data-driven solutions for real-world problems
-⚡ &nbsp; Fun fact: I debug models more than I debug code!
-
-</td>
-<td width="50%" align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/wakatime?username=palakurthyshivasaigoud-debug&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=c471ed&text_color=ffffff&layout=compact" width="100%" onerror="this.style.display='none'" />
-
-![AI](https://img.shields.io/badge/Focus-Artificial%20Intelligence-7c3aed?style=flat-square)
-![ML](https://img.shields.io/badge/Focus-Machine%20Learning-c471ed?style=flat-square)
-![NLP](https://img.shields.io/badge/Focus-NLP-12c2e9?style=flat-square)
-![MLOps](https://img.shields.io/badge/Focus-MLOps-00c896?style=flat-square)
-
-</td>
-</tr>
-</table>
+| | |
+|:---:|:---|
+| 🎓 | **B.Tech — Computer Science & Engineering** |
+| 🤖 | **AI / ML Engineer & Data Science Student** |
+| 📍 | **India** |
+| 🔭 | Building production-ready ML applications |
+| 🌱 | Exploring LLMs, Transformers & MLOps |
+| 💼 | Open to Internships & Full-time AI/ML Roles |
+| 🎯 | Solving real-world problems with data-driven AI |
+| ⚡ | Fun fact: I debug models more than I debug code! |
 
 </div>
+
 
 ---
 
