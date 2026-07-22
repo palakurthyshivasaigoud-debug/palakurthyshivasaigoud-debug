@@ -21,25 +21,38 @@
 
 ---
 
-## 🧠 About Me
+## 👨‍💻 About Me
 
-```python
-class ShivaSaiGoud:
-    def __init__(self):
-        self.name        = "Palakurthy Shiva Sai Goud"
-        self.role        = "AI / ML Engineer & Student"
-        self.focus       = ["Machine Learning", "NLP", "Deep Learning", "MLOps"]
-        self.stack       = ["Python", "TensorFlow", "PyTorch", "Streamlit", "FastAPI"]
-        self.cloud       = ["AWS", "GCP", "Azure"]
-        self.currently   = "Building intelligent, production-ready ML applications"
-        self.goal        = "Solving real-world problems through data-driven solutions"
+<div align="center">
 
-    def say_hello(self):
-        print("Thanks for stopping by! Let's build something amazing together 🚀")
+<table>
+<tr>
+<td width="50%">
 
-me = ShivaSaiGoud()
-me.say_hello()
-```
+🎓 &nbsp; **B.Tech — Computer Science & Engineering**
+🤖 &nbsp; **AI / ML Engineer & Data Science Student**
+📍 &nbsp; **India**
+🔭 &nbsp; Building production-ready ML applications
+🌱 &nbsp; Exploring LLMs, Transformers & MLOps
+💼 &nbsp; Open to Internships & Full-time AI/ML Roles
+🎯 &nbsp; Goal: Data-driven solutions for real-world problems
+⚡ &nbsp; Fun fact: I debug models more than I debug code!
+
+</td>
+<td width="50%" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/wakatime?username=palakurthyshivasaigoud-debug&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=c471ed&text_color=ffffff&layout=compact" width="100%" onerror="this.style.display='none'" />
+
+![AI](https://img.shields.io/badge/Focus-Artificial%20Intelligence-7c3aed?style=flat-square)
+![ML](https://img.shields.io/badge/Focus-Machine%20Learning-c471ed?style=flat-square)
+![NLP](https://img.shields.io/badge/Focus-NLP-12c2e9?style=flat-square)
+![MLOps](https://img.shields.io/badge/Focus-MLOps-00c896?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
